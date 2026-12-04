@@ -1,5 +1,8 @@
 # Open-NPU C Simulator
 
+> [!IMPORTANT]
+> **This repository has moved to [xiaoyaopeng/owlet-npu/csim](https://github.com/xiaoyaopeng/owlet-npu/tree/main/csim)** (part of the unified **[Owlet NPU](https://github.com/xiaoyaopeng/owlet-npu)** monorepo). Active development continues there.
+
 [中文版](README_CN.md)
 
 Cycle-approximate C simulator for the Open-NPU accelerator. Used as golden reference for RTL verification and model validation.

@@ -1,5 +1,8 @@
 # Open-NPU C 模拟器
 
+> [!IMPORTANT]
+> **本仓库已合并迁移至 [xiaoyaopeng/owlet-npu/csim](https://github.com/xiaoyaopeng/owlet-npu/tree/main/csim)**（统一单仓 **[Owlet NPU](https://github.com/xiaoyaopeng/owlet-npu)**），后续开发请移步新仓库。
+
 [English](README.md)
 
 Open-NPU 加速器的周期近似 C 模拟器，用作 RTL 验证的 golden reference 和模型验证。
